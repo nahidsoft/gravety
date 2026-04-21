@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Nahid Hasan Naim | Frontend & CMS Developer</title>
+  <meta name="description"
+    content="Portfolio of Nahid Hasan Naim — Frontend Web Developer & CMS Expert from Dhaka, Bangladesh. Specializing in WordPress, Webflow, Squarespace & Shopify." />
+
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+
+  <!-- Devicons for skill icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="/src/style.css" />
+
+  <style>
+    .brace-link {
+      color: var(--accent-cyan) !important;
+      text-decoration: none;
+      font-weight: 700;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    .brace-link:hover {
+      animation: brace-flash 0.6s ease-in-out;
+      text-shadow: 0 0 10px var(--accent-cyan), 0 0 20px var(--accent-cyan);
+    }
+
+    @keyframes brace-flash {
+      0% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.8;
+        transform: scale(1.1);
+        filter: brightness(1.5);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ======= NAVIGATION ======= -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">N<span>ahid</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-toggle" aria-label="Toggle dark/light mode">
+          <div class="toggle-track">
+            <div class="toggle-icons"><span>🌙</span><span>☀️</span></div>
+            <div class="toggle-thumb">☀️</div>
+          </div>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <section id="hero">
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-gradient"></div>
+    <div class="hero-content">
+      <div class="hero-left">
+        <p class="hero-greeting">Hello, World! &nbsp;👋</p>
+        <h1 class="hero-name">
+          Nahid Hasan<br />
+          <span class="highlight">Naim</span>
+        </h1>
+        <div class="hero-role-wrapper">
+          <span class="hero-role-prefix">I'm a &nbsp;</span>
+          <span id="typewriter-text"
+            data-roles="Frontend Developer,CMS Expert,WordPress Developer,Webflow Specialist"></span>
+        </div>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">
+            <span>🚀</span><span>View My Work</span>
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <span>💬</span><span>Get In Touch</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="num" data-count="1" data-suffix="+">0+</span>
+            <span class="label">Years Experience</span>
+          </div>
+          <div class="hero-stat">
+            <span class="num" data-count="14" data-suffix="+">0+</span>
+            <span class="label">Projects</span>
+          </div>
+          <div class="hero-stat">
+            <span class="num" data-count="100" data-suffix="%">0%</span>
+            <span class="label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="profile-ring-container">
+          <div class="ring-outer"></div>
+          <div class="ring-middle"></div>
+          <div class="ring-inner"></div>
+          <div class="profile-photo-wrap">
+            <img src="naimNahid.png" alt="Nahid Hasan Naim"
+              style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;" />
+          </div>
+          <div class="floating-badge badge-1">
+            <span class="dot" style="background:#10B981"></span>
+            <span>CMS Expert</span>
+          </div>
+          <div class="floating-badge badge-2">
+            <span class="dot" style="background:var(--accent-blue)"></span>
+            <span>Frontend Dev</span>
+          </div>
+          <div class="floating-badge badge-3">
+            <span class="dot" style="background:#F59E0B"></span>
+            <span>Problem Solver</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <span class="arrow">↓</span>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// about me</span>
+        <h2 class="section-title">Who Am I?</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal-left">
+          <img src="naimNahid.png" alt="Nahid Hasan Naim" class="about-photo" style="object-fit: cover;" />
+          <div class="about-name">Nahid Hasan Naim</div>
+          <div class="about-university">BSc CSE · Dhaka International University</div>
+          <ul class="about-contact-list">
+            <li><span class="icon">📧</span> hnhasan0027@gmail.com</li>
+            <li><span class="icon">📱</span> 01823240027</li>
+            <li><span class="icon">📍</span> Dhaka, Bangladesh</li>
+          </ul>
+          <div class="about-social">
+            <a href="https://github.com/nahidsoft" target="_blank" class="social-btn">
+              <span>⌨</span> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/nahid-hasan-75a559285/" target="_blank" class="social-btn">
+              <span>💼</span> LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="about-right reveal-right">
+          <p class="about-text">
+            I'm a passionate computer science student with a strong enthusiasm for web development and software
+            engineering. Currently pursuing my degree at Dhaka International University while actively building projects
+            and expanding my technical skills.
+            <br><br>
+            I specialize in building custom solutions using WordPress, Webflow, Squarespace, and Shopify, while also
+            having a deep understanding of modern frontend technologies like React.js and plain HTML/CSS/JS. I enjoy
+            turning ideas into reality through code and am always eager to learn new technologies and tackle challenging
+            problems.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SKILLS ======= -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// tech stack</span>
+        <h2 class="section-title">Skills & Expertise</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-container">
+        <div class="skill-category reveal" data-delay="000">
+          <div class="skill-cat-title">CMS Platforms</div>
+          <div class="skills-grid">
+            <div class="skill-chip"><i class="devicon-wordpress-plain"></i><span>WordPress</span></div>
+            <div class="skill-chip"><i class="devicon-webflow-plain"></i><span>Webflow</span></div>
+            <div class="skill-chip"><span>Squarespace</span></div>
+            <div class="skill-chip"><span>Shopify</span></div>
+          </div>
+        </div>
+        <div class="skill-category reveal" data-delay="100">
+          <div class="skill-cat-title">Frontend</div>
+          <div class="skills-grid">
+            <div class="skill-chip"><i class="devicon-react-original"></i><span>React.js</span></div>
+            <div class="skill-chip"><i class="devicon-javascript-plain"></i><span>JavaScript</span></div>
+            <div class="skill-chip"><i class="devicon-html5-plain"></i><span>HTML5</span></div>
+            <div class="skill-chip"><i class="devicon-css3-plain"></i><span>CSS3</span></div>
+            <div class="skill-chip"><i class="devicon-bootstrap-plain"></i><span>Bootstrap</span></div>
+          </div>
+        </div>
+        <div class="skill-category reveal" data-delay="200">
+          <div class="skill-cat-title">Backend & Tools</div>
+          <div class="skills-grid">
+            <div class="skill-chip"><i class="devicon-nodejs-plain"></i><span>Node.js</span></div>
+            <div class="skill-chip"><i class="devicon-express-original"></i><span>Express.js</span></div>
+            <div class="skill-chip"><i class="devicon-mongodb-plain"></i><span>MongoDB</span></div>
+            <div class="skill-chip"><i class="devicon-git-plain"></i><span>Git & GitHub</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= EXPERIENCE / EDUCATION ======= -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// work history</span>
+        <h2 class="section-title">Experience & Education</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="exp-edu-grid">
+        <div>
+          <h3
+            style="font-size:0.8rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.15em;margin-bottom:1.5rem;font-family:'JetBrains Mono',monospace;">
+            Work Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item reveal" data-delay="000">
+              <div class="timeline-date">2022 — Present</div>
+              <div class="timeline-card">
+                <div class="timeline-role">Freelance Web Developer</div>
+                <div class="timeline-company">Self-Employed</div>
+                <div class="timeline-location">📍 Dhaka, Bangladesh</div>
+                <ul class="timeline-bullets">
+                  <li>Designed and developed 14+ websites for clients globally.</li>
+                  <li>Specialized in custom CMS solutions using WordPress and Webflow.</li>
+                  <li>Achieved 100% client satisfaction through high-quality work and communication.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3
+            style="font-size:0.8rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.15em;margin-bottom:1.5rem;font-family:'JetBrains Mono',monospace;">
+            Education</h3>
+          <div class="timeline">
+            <div class="timeline-item reveal" data-delay="100">
+              <div class="timeline-date">Present</div>
+              <div class="timeline-card">
+                <div class="timeline-role">BSc in Computer Science & Engineering</div>
+                <div class="timeline-company">Dhaka International University</div>
+                <div class="timeline-location">📍 Dhaka, Bangladesh</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= PROJECTS ======= -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// showcase</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card featured reveal" data-delay="000">
+          <div class="project-header">
+            <div class="project-icon">🛒</div>
+            <span class="project-featured-badge">Featured</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">E-Commerce Shopify Store</h3>
+            <p class="project-desc">A fully customized Shopify storefront with a custom Liquid theme, optimized checkout
+              flow, and product filtering.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">Shopify</span>
+              <span class="tech-tag">Liquid</span>
+              <span class="tech-tag">CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/nahidsoft" target="_blank" class="project-link">⌨ GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-delay="100">
+          <div class="project-header">
+            <div class="project-icon">🌐</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Developer Portfolio</h3>
+            <p class="project-desc">Personal portfolio website built with React and MERN stack. Features scroll
+              animations, dark mode, glassmorphism UI, and a functional contact form.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/nahidsoft/My-Portfolio" target="_blank" class="project-link">⌨ GitHub</a>
+              <a href="https://my-portfolio-rosy-zeta-16.vercel.app/" target="_blank" class="project-link">🚀 Live
+                Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-delay="200">
+          <div class="project-header">
+            <div class="project-icon">⚡</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Marketing Landing Page</h3>
+            <p class="project-desc">A high-converting marketing landing page built with clean HTML, CSS and JavaScript.
+              Focused on performance optimization and conversion rate improvement.</p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/nahidsoft/Marketing-Landing-Page-M8" target="_blank" class="project-link">⌨
+                GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-left reveal-left">
+          <span class="section-tag">// let's connect</span>
+          <h2 style="margin-top:1rem;margin-bottom:1rem;font-size:clamp(2rem,4vw,3rem);">
+            Get In <span
+              style="background:linear-gradient(135deg,var(--accent-blue),var(--accent-cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Touch</span>
+          </h2>
+          <p style="font-size:1rem;color:var(--text-secondary);line-height:1.8;margin-bottom:2rem;">
+            Whether you have a project idea, want to collaborate, or just want to say hi —
+            my inbox is always open. Let's build something amazing together.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:hnhasan0027@gmail.com" class="contact-link">
+              <span class="link-icon">📧</span>
+              <div class="link-info">
+                <div class="link-label">Email</div>
+                <div class="link-value">hnhasan0027@gmail.com</div>
+              </div>
+            </a>
+            <a href="tel:01823240027" class="contact-link">
+              <span class="link-icon">📱</span>
+              <div class="link-info">
+                <div class="link-label">Phone</div>
+                <div class="link-value">01823240027</div>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/nahid-hasan-75a559285/" target="_blank" class="contact-link">
+              <span class="link-icon">💼</span>
+              <div class="link-info">
+                <div class="link-label">LinkedIn</div>
+                <div class="link-value">Nahid Hasan</div>
+              </div>
+            </a>
+            <a href="https://github.com/nahidsoft" target="_blank" class="contact-link">
+              <span class="link-icon">⌨</span>
+              <div class="link-info">
+                <div class="link-label">GitHub</div>
+                <div class="link-value">nahidsoft</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-right reveal-right">
+          <div class="contact-card">
+            <h3 class="contact-card-title">Open to Opportunities</h3>
+            <p class="contact-card-sub">Freelance Projects · Remote Work · Full-time</p>
+            <div class="available-badge">
+              <span class="available-dot"></span>
+              Available for new opportunities
+            </div>
+            <ul class="quick-facts">
+              <li><span class="fact-icon">🏫</span> BSc CSE — Dhaka International University</li>
+              <li><span class="fact-icon">📍</span> Dhaka, Bangladesh</li>
+              <li><span class="fact-icon">🌐</span> Open to remote roles worldwide</li>
+              <li><span class="fact-icon">💻</span> CMS &amp; Frontend Web Development</li>
+            </ul>
+            <div class="resume-btn">
+              <a href="/Frontend Web Developer -cv.pdf" download class="btn-primary">
+                <span>📄</span><span>Download Resume</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Nahid.dev</div>
+      <p class="footer-text">Nahid Hasan Naim · Frontend & CMS Developer</p>
+      <p class="footer-mono">
+        &lt;built_with&gt; Vite + HTML/CSS/JS + ❤️ &lt;/built_with&gt;
+      </p>
+      <p class="footer-copyright"
+        style="font-size: 0.7rem; color: var(--text-muted); margin-top: 1.5rem; opacity: 0.6; font-family: 'Inter', sans-serif;">
+        &copy; <span id="current-year"></span> Nahid Hasan Naim. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+  <script src="/src/main.js" type="module"></script>
+</body>
+
+</html>
